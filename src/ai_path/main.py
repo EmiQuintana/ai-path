@@ -1,12 +1,20 @@
-from ai_path.inventory import Product
+from pprint import pprint
+
+from pydantic import ValidationError
+
+from ai_path.models import Product
 
 
 def main() -> None:
-    product = Product("teclado", 45, 3)
+    data = {"name": "mouse", "price": "20.5", "stock": 4}
+    product = Product.model_validate(data)
+    print(product.model_dump())
+
+    invalid = {"name": "", "price": -1, "stock": "abc"}
     try:
-        product.remove_stock(5)
-    except ValueError as error:
-        print(error)
+        Product.model_validate(invalid)
+    except ValidationError as error:
+        pprint(error.errors(include_url=False))
 
 
 if __name__ == "__main__":
