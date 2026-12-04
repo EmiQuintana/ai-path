@@ -98,4 +98,4 @@ ai-path/
 
 ---
 
-Si algo de lo que ves te sirvió, o tenés un consejo para alguien que viene del frontend, abrí un issue o escribime por [LinkedIn](https://www.linkedin.com/in/TU-USUARIO). ¡Se agradece! 🙌
+Si algo de lo que ves te sirvió, o tenés un consejo para alguien que viene del frontend, abrí un issue o escribime por [LinkedIn](https://www.linkedin.com/in/maria-emilia-quintana). ¡Se agradece! 🙌
