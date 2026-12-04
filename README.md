@@ -24,9 +24,9 @@ Sigo la guía [ai-engineering-path](https://github.com/paulakunning/ai-engineeri
 
 - [x] Entorno con `uv`, entornos virtuales y estructura de un proyecto
 - [x] Sintaxis viniendo de JS: tipos, listas, diccionarios, clases, módulos, excepciones
-- [ ] Type hints y Pydantic
+- [x] Type hints y Pydantic
 - [x] Pedidos HTTP con `httpx`
-- [ ] `async`/`await`
+- [x] `async`/`await`
 - [ ] FastAPI
 - [ ] Tests con `pytest`
 - [ ] Primera llamada a un LLM desde Python
