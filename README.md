@@ -4,7 +4,7 @@ Hola, soy Emi 👋 Soy **Frontend Developer** (React, Next.js, TypeScript) y est
 
 Este repo es mi cuaderno de estudio público: acá subo el código que voy escribiendo, lo que aprendo en cada etapa y los proyectos que voy construyendo. Voy actualizándolo a medida que avanzo, así que si lo ves cambiar, es eso ✨
 
-📍 [LinkedIn](https://www.linkedin.com/in/TU-USUARIO) · 💻 [GitHub](https://github.com/EmiQuintana)
+📍 [LinkedIn](https://www.linkedin.com/in/maria-emilia-quintana) · 💻 [GitHub](https://github.com/EmiQuintana)
 
 > **Estoy en búsqueda laboral** como Frontend Developer. Si tu equipo está sumando IA a sus productos, escribime.
 
