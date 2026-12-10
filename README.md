@@ -27,8 +27,8 @@ Sigo la guía [ai-engineering-path](https://github.com/paulakunning/ai-engineeri
 - [x] Type hints y Pydantic
 - [x] Pedidos HTTP con `httpx`
 - [x] `async`/`await`
-- [ ] FastAPI
-- [ ] Tests con `pytest`
+- [x] FastAPI
+- [x] Tests con `pytest`
 - [ ] Primera llamada a un LLM desde Python
 
 ### 2. Fundamentos de LLMs
